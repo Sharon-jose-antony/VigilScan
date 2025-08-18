@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: vigils
+Version: 1.0.0
+Summary: Vigils - Lightweight Antivirus Tool
+Author: Your Name
+Requires-Python: >=3.6
+Requires-Dist: watchdog
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary

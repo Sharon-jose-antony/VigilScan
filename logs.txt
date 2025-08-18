@@ -1,0 +1,2 @@
+2025-08-09 22:03:35.585010 CLEAN -> /home/sharon/oldav/test_eicar_full.txt
+2025-08-09 22:04:44.680529 CLEAN -> /home/sharon/oldav/1754721130_6c6cafd2_test_eicar1.txt

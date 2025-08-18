@@ -1,0 +1,7 @@
+setup.py
+vigils.egg-info/PKG-INFO
+vigils.egg-info/SOURCES.txt
+vigils.egg-info/dependency_links.txt
+vigils.egg-info/entry_points.txt
+vigils.egg-info/requires.txt
+vigils.egg-info/top_level.txt
