@@ -1,3 +1,4 @@
+README.md
 setup.py
 vigils.egg-info/PKG-INFO
 vigils.egg-info/SOURCES.txt

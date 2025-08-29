@@ -1,8 +1,10 @@
 # ui.py
+
 import os
 import scanner
 import monitor
 from monitor import Monitor
+
 
 def main_menu():
     auto_quarantine = False

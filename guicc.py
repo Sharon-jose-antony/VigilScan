@@ -15,7 +15,7 @@ class App:
 
         # === Background Image ===
         try:
-            bg_img = Image.open("dd1.jpg").resize((1920, 1080))
+            bg_img = Image.open("/home/sharon/oldscan/oldav/bgimage1.png").resize((1920, 1080))
             self.bg_photo = ImageTk.PhotoImage(bg_img)
         except:
             self.bg_photo = None
