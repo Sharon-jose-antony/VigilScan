@@ -8,3 +8,4 @@ Vigils is a simple lightweight antivirus tool for Linux, inspired by ClamAV, wit
 git clone https://github.com/yourusername/vigils.git
 cd vigils
 pipx install .
+# VigilScan
